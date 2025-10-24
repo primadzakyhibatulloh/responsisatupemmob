@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp">
+
+            <ImageView
+                android:id="@+id/iv_stadium_background"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Stadium Background"
+                app:srcCompat="@drawable/std"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/iv_club_crest"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:scaleType="fitCenter"
+                    android:background="@android:color/white"
+                    android:padding="4dp"/>
+
+                <TextView
+                    android:id="@+id/tv_team_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:background="@color/design_default_color_error"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="4dp"
+                    android:textColor="@android:color/white"
+                    tools:text="Angers SCO"/>
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="-20dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="@color/design_default_color_error">
+
+            <TextView
+                android:id="@+id/tv_short_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:justificationMode="inter_word"
+                android:hyphenationFrequency="normal"
+                tools:text="Angers SCO adalah klub Prancis, didirikan pada 1919 dan bermain di Ligue 1. Klub ini memainkan pertandingan kandang di Stade Raymond Kopa."/>
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp">
+
+            <androidx.cardview.widget.CardView android:id="@+id/card_history" style="@style/MenuCardStyle">
+                <LinearLayout style="@style/MenuCardContentStyle">
+                    <ImageView style="@style/MenuIconStyle" app:srcCompat="@drawable/ic_soccer_ball"/>
+                    <TextView style="@style/MenuTextStyle" android:text="Club History"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:id="@+id/card_head_coach" style="@style/MenuCardStyle">
+                <LinearLayout style="@style/MenuCardContentStyle">
+                    <ImageView style="@style/MenuIconStyle" app:srcCompat="@drawable/ic_coach_placeholder"/>
+                    <TextView style="@style/MenuTextStyle" android:text="Head Coach"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:id="@+id/card_team_squad" style="@style/MenuCardStyle">
+                <LinearLayout style="@style/MenuCardContentStyle">
+                    <ImageView style="@style/MenuIconStyle" app:srcCompat="@drawable/ic_team_squad"/>
+                    <TextView style="@style/MenuTextStyle" android:text="Team Squad"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="32dp"/>
+    </LinearLayout>
+</ScrollView>
